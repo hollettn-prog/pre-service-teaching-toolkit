@@ -1,6 +1,6 @@
 # Pre-Service Teaching Toolkit
 
-A shared UW–Whitewater Toolkit with separate HEALTHED 445 and PEPROF 437 workspaces. Prepared as a standalone repository candidate; no remote repository, GitHub Pages site, or Apps Script deployment has been created or changed.
+A shared UW–Whitewater Toolkit with separate HEALTHED 445 and PEPROF 437 workspaces. Shared repository: https://github.com/hollettn-prog/pre-service-teaching-toolkit. Planning pages: https://hollettn-prog.github.io/pre-service-teaching-toolkit/. The existing Apps Script deployment has not been changed.
 
 ## Review
 
@@ -16,7 +16,7 @@ A shared UW–Whitewater Toolkit with separate HEALTHED 445 and PEPROF 437 works
 | --- | --- |
 | `src/catalog-builder.py` | Course-specific prompts, criteria, assignments, and WISE labs |
 | `src/app.js`, `src/app.css` | Shared accessible interface and local draft/export behavior |
-| `index.html` | Self-contained static preview; no Google connection |
+| `index.html` | Self-contained planning app; no Google connection |
 | `apps-script/ToolkitV2.html` | Same interface for the Apps Script web app |
 | `apps-script/ToolkitV2.js` | Optional student-owned Drive working copies |
 | `apps-script/LegacyCode.js` and legacy HTML files | Preserved original routes and functions |
