@@ -28,4 +28,17 @@ Three new pages were saved and verified unpublished:
 
 Each page is linked from its corresponding HEALTHED redesign Learning Materials page. Existing module lists and assignment objects were not changed during this work. No items were published, unpublished, or deleted; no grades, rubrics, settings, or submissions were changed. No PEPROF Canvas content was edited in this task.
 
-The Toolkit app remains a local repository candidate. The remote repo creation, hosting, Apps Script switch, and interactive links in Canvas assignments remain pending instructor approval of the concrete migration.
+## Approved publication and connection completed
+
+On December 1 the instructor explicitly approved creating the shared repository, publishing its planning pages, and connecting both courses’ redesign assignments.
+
+- Repository: https://github.com/hollettn-prog/pre-service-teaching-toolkit
+- Published planning pages: https://hollettn-prog.github.io/pre-service-teaching-toolkit/
+- All twenty hosted course/module routes loaded with their correct assignment return links.
+- All nine HEALTHED 445 and eleven PEPROF 437 redesign assignments now contain the matching interactive workspace link. Original descriptions were extended rather than replaced.
+- Saved-page checks preserved displayed points, submission method, due/availability dates, and rubric content. Publication controls matched before/after where rendered at capture; the M4 health initial control had not yet rendered, but its previously published state was retained and no publication control was used.
+- Both complete module inventories retain the same titles, item links, and item order. No current assignment object was edited, moved, deleted, or replaced.
+- Canvas publication states were not changed. Grades and student submissions were not opened or altered.
+- The existing Google Apps Script deployment and older Drive documents remain unchanged. The published planning pages use browser drafts and file exports; they do not claim live Drive integration.
+
+The earlier download/print and university Drive checks listed above remain accurately scoped; this publication does not claim those additional checks were completed.

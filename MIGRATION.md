@@ -1,6 +1,6 @@
-# Proposed migration for approval
+# Shared Toolkit migration
 
-Proposed repository: `hollettn-prog/pre-service-teaching-toolkit`.
+Approved repository: `hollettn-prog/pre-service-teaching-toolkit`.
 
 ## Preserve what students already use
 
@@ -25,4 +25,4 @@ Proposed repository: `hollettn-prog/pre-service-teaching-toolkit`.
 4. Append the generated section to **redesign assignments only**, after reading the current description. Preserve all original directions, point values, rubrics, dates, submission settings, grades, and student submissions.
 5. Keep Canvas items unpublished unless the instructor explicitly authorizes publication. Verify links after Canvas saves/sanitizes HTML. Do not add duplicate assignments or grade columns.
 
-The new repository and deployment switch require instructor approval because the standing instruction is not to publish. The current Canvas assignment descriptions have not been given placeholder or localhost links.
+The instructor approved the new public repository and planning-page publication on December 1, 2026. Both courses’ redesign assignments are connected to the verified HTTPS planning pages. No Canvas content was published. A change to the existing Google Apps Script deployment remains a separate future action; it was not performed.
