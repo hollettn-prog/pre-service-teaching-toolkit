@@ -1,0 +1,1 @@
+{"name":"pre-service-teaching-toolkit","version":"2.0.0","private":true,"type":"module","scripts":{"build":"python3 src/catalog-builder.py && node scripts/build.mjs","test":"node --test tests/*.test.mjs","preview":"python3 -m http.server 4175 --bind 127.0.0.1"}}

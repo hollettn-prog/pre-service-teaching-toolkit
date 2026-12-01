@@ -1,0 +1,12 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+const read=p=>fs.readFileSync(path.join(root,p),'utf8');
+const catalog=read('src/catalog.json');
+const safe=catalog.replaceAll('<','\\u003c');
+const html=`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pre-Service Teaching Toolkit · UW–Whitewater</title><style>${read('src/app.css')}</style></head><body><a class="skip" href="#app">Skip to workspace</a><header><p>UW–WHITEWATER · TEACHER EDUCATION</p><h1>Your Teaching Toolkit</h1><p>Develop resources. Make teaching decisions. Keep useful work.</p></header><div style="max-width:1120px;margin:1rem auto;padding:0 1rem" class="no-print"><p class="notice">Working draft preview. Canvas remains the source for assignment directions and submission. Keep student names, health details, and identifying school information out of your responses.</p><p id="storage-warning" class="warning" hidden>Browser storage is unavailable. Download a portable draft before leaving.</p><p id="status" class="status" role="status" aria-live="polite"></p></div><main id="app"></main><footer>HEALTHED 445 · PEPROF 437 | Your work is not submitted to Canvas automatically.</footer><dialog id="confirm-dialog" aria-labelledby="confirm-title" aria-describedby="confirm-message"><h2 id="confirm-title">Confirm draft change</h2><p id="confirm-message"></p><div class="actions"><button type="button" id="confirm-cancel">Keep current draft</button><button type="button" id="confirm-yes">Continue</button></div></dialog><script type="application/json" id="toolkit-catalog">${safe}</script><script>${read('src/app.js')}</script></body></html>`;
+fs.writeFileSync(path.join(root,'index.html'),html);
+fs.writeFileSync(path.join(root,'apps-script/ToolkitV2.html'),html);
+fs.writeFileSync(path.join(root,'apps-script/ToolkitCatalog.html'),catalog);
+console.log(`Built ${JSON.parse(catalog).courses.reduce((n,c)=>n+c.modules.length,0)} workspaces in static and Apps Script formats.`);
